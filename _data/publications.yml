@@ -3,6 +3,20 @@
 # sort_date is month precision; same-month entries retain their prior order.
 # A null sort_date preserves the entry among its original group neighbors.
 # EyeAgent uses acceptance month while awaiting formal publication.
+- title: "SCOPE-4D: Endoscopic 4D Geometry Foundation Models"
+  rank_a: true
+  sort_date: null
+  authors: "Chaoyi Zhou, Zhongpai Gao, Anwesa Choudhuri, Meng Zheng, Benjamin Planche, Run Wang, Terrence Chen, <b>Siyu Huang</b>, Ziyan Wu"
+  venue: "International Conference on Learning Representations (ICLR), 2027"
+  pdf: "https://arxiv.org/pdf/2610.02343"
+  project: "https://chaoyizh.github.io/SCOPE-4D-page/"
+  paper: "https://arxiv.org/abs/2610.02343"
+  tags:
+    - 3D
+    - Medical
+    - Foundation Model
+    - Dataset and Benchmark
+
 
 - title: "Lang-SVG: Hierarchical Image Vectorization with Language Priors"
   rank_a: true
